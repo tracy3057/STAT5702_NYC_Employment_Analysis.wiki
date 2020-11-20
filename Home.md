@@ -1,0 +1,11 @@
+2020.11.20
+Next steps reminder:
+Occupation chapter
+1. sex+salary: /Users/tracy/Desktop/STAT5702_NYC_Employment_Analysis/RawData/OccupationVSotherVariables/OccupationBySex&Earning
+2. education: /Users/tracy/Desktop/STAT5702_NYC_Employment_Analysis/RawData/OccupationVSotherVariables/EmploymentBySex&Education16-19
+
+
+/Users/tracy/Desktop/STAT5702_NYC_Employment_Analysis/RawData/population
+The above dataset provides us with the population in different counties, try whether the employed/population = employment rate
+
+After analyzing the above datasets, I think we can finish with the folder of OccupationVSotherVariables, population and salary distribution
