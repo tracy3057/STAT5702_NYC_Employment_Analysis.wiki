@@ -9,3 +9,7 @@ Occupation chapter
 The above dataset provides us with the population in different counties, try whether the employed/population = employment rate
 
 After analyzing the above datasets, I think we can finish with the folder of OccupationVSotherVariables, population and salary distribution
+
+2020.11.24
+Working on salary
+Not sure about whether we need to fill NA with 0 or replace NA with the average
