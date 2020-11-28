@@ -17,3 +17,6 @@ Not sure about whether we need to fill NA with 0 or replace NA with the average
 2020.11.27
 education + gdp
 education analysis based on type of data, same as previous ones (occupation-based), or similar to gdp analysis
+
+2020.11.28
+Maybe we can work on the connection between salary and age
