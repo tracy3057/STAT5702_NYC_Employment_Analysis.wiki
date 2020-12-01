@@ -23,3 +23,4 @@ Maybe we can work on the connection between salary and age
 
 2020.12.01
 try to use d3 to show yearly-related graphs interactively.
+or for different counties or races, when you select the name of the borough/year/race/...(you need to click on it), changes will show accordingly.
