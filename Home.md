@@ -20,3 +20,6 @@ education analysis based on type of data, same as previous ones (occupation-base
 
 2020.11.28
 Maybe we can work on the connection between salary and age
+
+2020.12.01
+try to use d3 to show yearly-related graphs interactively.
